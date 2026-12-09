@@ -3,18 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>YouTube Uploader</title>
+<title>PromptToVideo Publisher</title>
 <style>
-  body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
   a { color: #0b57d0; }
+  code { background: #f2f2f2; padding: 0 .25em; }
 </style>
 </head>
 <body>
-<h1>YouTube Uploader</h1>
-<p>YouTube Uploader ist ein privates, nicht kommerzielles Werkzeug. Es lädt selbst erstellte Videos automatisch auf den YouTube-Kanal seines Betreibers hoch.</p>
-<p>Das Tool wird nicht öffentlich angeboten und von niemand anderem genutzt. Es greift über die YouTube Data API v3 ausschließlich auf den Kanal des Betreibers zu.</p>
-<p><a href="privacy.html">Datenschutzerklärung</a></p>
+<h1>PromptToVideo Publisher</h1>
+<p>PromptToVideo Publisher ist ein privates, nicht kommerzielles Werkzeug eines einzelnen Creators. Es veröffentlicht selbst erstellte Kurzvideos auf dem eigenen YouTube-Kanal des Betreibers.</p>
+
+<h2>So funktioniert es</h2>
+<ol>
+  <li>Der Betreiber schreibt eine Idee (Prompt) für ein Video.</li>
+  <li>Auf dem eigenen Server wird daraus ein Video erstellt und vom Betreiber geprüft.</li>
+  <li>Das Tool lädt das fertige Video mit Titel, Beschreibung und Tags über die YouTube Data API v3 auf den eigenen Kanal hoch – auf Wunsch zu einem geplanten Zeitpunkt.</li>
+</ol>
+<p>Das Tool wird nicht öffentlich angeboten und von niemand anderem genutzt. Es greift ausschließlich auf den Kanal des Betreibers zu und nutzt nur die Berechtigungen <code>youtube.upload</code> und <code>youtube.readonly</code>.</p>
+
+<p>
+  <a href="privacy.html">Datenschutzerklärung</a> ·
+  <a href="https://github.com/ArneLovesClaude/prompttovideo-publisher">Quellcode des Upload-Skripts</a>
+</p>
 <hr>
-<p><em>YouTube Uploader is a private, non-commercial tool that uploads self-made videos to its operator's own YouTube channel via the YouTube Data API v3. <a href="privacy.html">Privacy policy</a>.</em></p>
+<p><em>PromptToVideo Publisher is a private, non-commercial tool used by a single creator to publish their own short videos to their own YouTube channel via the YouTube Data API v3 (scopes: youtube.upload, youtube.readonly). It is not offered to anyone else. <a href="privacy.html">Privacy policy</a> · <a href="https://github.com/ArneLovesClaude/prompttovideo-publisher">Source code</a>.</em></p>
 </body>
 </html>
